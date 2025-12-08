@@ -154,7 +154,7 @@ copies or substantial portions of the Software.
 ## 📞 Contact
 Author: Eza Aditya Nugroho & Bima Arjuna
 
-Email: ezaadityanugroho1@gmail.com & 
+Email: ezaadityanugroho1@gmail.com & bimaarjunaaaaa@gmail.com
 
   For questions or support, open an issue or discussion in this repository.
 
